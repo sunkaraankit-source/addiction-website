@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Addiction Awareness — Healthier Futures Campaign</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#080812;
+      --glass: rgba(255,255,255,0.04);
+      --accent1: #ff2d55; /* red */
+      --accent2: #ff7a00; /* orange */
+      --accent3: #00a3ff; /* blue */
+      --accent4: #ffd800; /* yellow */
+      --accent5: #8a2be2; /* violet */
+      --glass2: rgba(255,255,255,0.03);
+    }
+    *{box-sizing:border-box;font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial}
+    body{margin:0;background:linear-gradient(120deg,#03030a 0%, #071025 50%, #0b0813 100%);color:#e6eef8;}
+    header{padding:28px 48px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:64px;height:64px;border-radius:12px;background:conic-gradient(from 120deg,#ff2d55,#ff7a00,#00a3ff,#ffd800,#8a2be2);box-shadow:0 8px 30px rgba(138,43,226,0.16);display:flex;align-items:center;justify-content:center;font-weight:800;color:#071025}
+    nav a{color:rgba(230,238,248,0.9);margin:0 10px;text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;padding:40px 48px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:16px;padding:24px;box-shadow:0 10px 40px rgba(0,0,0,0.6);}
+    h1{font-size:36px;margin:0 0 8px}
+    p.lead{opacity:0.9;margin-top:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:28px}
+    .stat{padding:18px;border-radius:12px;background:linear-gradient(180deg,var(--glass),transparent);border:1px solid rgba(255,255,255,0.03);}
+    footer{margin-top:40px;padding:28px 48px;border-top:1px solid rgba(255,255,255,0.03);display:flex;justify-content:space-between;align-items:center}
+    .footer-left{max-width:60%}
+    .socials a{margin-right:12px;color:inherit;text-decoration:none}
+    .img-slab{border-radius:12px;overflow:hidden;height:420px}
+    .img-slab img{width:100%;height:100%;object-fit:cover;display:block}
+    .subpages{padding:24px 48px}
+    .topic{display:flex;gap:20px;align-items:flex-start;padding:18px;border-radius:12px;background:linear-gradient(90deg, rgba(0,163,255,0.03), rgba(138,43,226,0.02));margin-bottom:12px}
+    .topic img{width:160px;height:110px;object-fit:cover;border-radius:10px}
+    .cta{display:inline-block;padding:12px 16px;border-radius:10px;background:linear-gradient(90deg,var(--accent3),var(--accent5));text-decoration:none;color:#071025;font-weight:700}
+    /* responsive */
+    @media(max-width:980px){.hero{grid-template-columns:1fr;}.grid{grid-template-columns:repeat(2,1fr)}.subpages{padding:16px}.img-slab{height:260px}}
+    @media(max-width:560px){.grid{grid-template-columns:1fr}.brand .logo{width:48px;height:48px}.hero{padding:18px}.header{padding:12px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">AA</div>
+      <div>
+        <div style="font-weight:800">Addiction Awareness</div>
+        <div style="font-size:12px;opacity:0.7">Healthier Futures Campaign</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#physical">Physical Addictions</a>
+      <a href="#digital">Digital Addictions</a>
+      <a href="#family">Family Impact</a>
+      <a href="#prevention">Prevention</a>
+      <a href="#resources">Resources</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="card">
+      <h1>How addiction affects individuals, families & society</h1>
+      <p class="lead">A campaign site connecting evidence, ethics and action — exploring physical (alcohol, tobacco, opioids) and digital (internet, gaming, social media) addictions, with data-driven visuals and practical steps for communities.</p>
+      <div class="grid">
+        <div class="stat"><strong>Global alcohol consumption</strong><div style="font-size:22px;margin-top:8px">~5.5 L per adult (2019)</div><div style="opacity:0.75;font-size:12px">WHO global info system on alcohol & health</div></div>
+        <div class="stat"><strong>Tobacco users</strong><div style="font-size:22px;margin-top:8px">~1.3 billion</div><div style="opacity:0.75;font-size:12px">WHO estimates (2022)</div></div>
+        <div class="stat"><strong>Drug-attributable deaths (2019)</strong><div style="font-size:22px;margin-top:8px">~600,000</div><div style="opacity:0.75;font-size:12px">UNODC / WHO</div></div>
+      </div>
+
+      <p style="margin-top:6px">This site includes interactive charts (below), evidence summaries, family & societal impact pages, ethics and responsible-behaviour toolkits for schools and workplaces.</p>
+
+      <div style="margin-top:20px">
+        <a class="cta" href="#prevention">See prevention & ethics toolkit</a>
+      </div>
+    </div>
+
+    <aside class="img-slab card">
+      <!-- IMAGE PLACEHOLDER: replace with high-resolution images for campaign use -->
+      <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Awareness visual">
+    </aside>
+  </section>
+
+  <section id="physical" class="subpages">
+    <h2 style="margin-left:8px">Physical addictions</h2>
+    <div class="topic card">
+      <img src="https://images.unsplash.com/photo-1519305126345-8a30f2f3f3fb?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="alcohol">
+      <div>
+        <h3>Alcohol</h3>
+        <p>Harmful alcohol use is a major risk factor for death and disability. Per‑capita consumption (2019) was ~5.5 L per person aged 15+. Policies such as taxation, advertising limits, and screening/treatment improve outcomes.</p>
+        <a class="cta" href="#resources">Learn about treatment</a>
+      </div>
+    </div>
+
+    <div class="topic card">
+      <img src="https://images.unsplash.com/photo-1602080758889-3b44f3df0b8b?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="tobacco">
+      <div>
+        <h3>Tobacco & vaping</h3>
+        <p>About 1.3 billion people use tobacco worldwide. Tobacco causes millions of deaths each year and deepens household poverty in low-income settings.</p>
+        <a class="cta" href="#resources">Policy & quitting help</a>
+      </div>
+    </div>
+
+    <div class="topic card">
+      <img src="https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="opioids">
+      <div>
+        <h3>Opioids & other drugs</h3>
+        <p>Drug-use related deaths numbered in the hundreds of thousands (WHO/UNODC estimates). Opioids are implicated in the majority of fatal drug overdoses globally.</p>
+        <a class="cta" href="#resources">Harm reduction & treatment</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="digital" class="subpages">
+    <h2 style="margin-left:8px">Digital addictions</h2>
+    <p style="margin-left:8px">Digital addiction covers problematic smartphone use, social-media addiction, gaming disorder and excessive internet behaviors. Meta-analyses estimate smartphone addiction pooled prevalence around 27% and other pooled figures for internet addiction range 30%+ in some populations.</p>
+
+    <div class="topic card">
+      <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="internet addiction">
+      <div>
+        <h3>Internet, gaming & social media</h3>
+        <p>Young people are at higher risk. Signs include loss of control, neglect of other activities, mood changes, and impaired functioning. Ethical awareness, digital literacy and healthy routines reduce harm.</p>
+        <a class="cta" href="#prevention">Ethics & routines</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="family" class="subpages">
+    <h2 style="margin-left:8px">Family & societal impact</h2>
+    <p style="margin-left:8px">Addiction harms household finances, parenting, employment and increases healthcare burden. Families often experience emotional strain, stigma and intergenerational effects. Community-based peer support and family therapy are effective components of recovery.</p>
+  </section>
+
+  <section id="charts" class="subpages card" style="margin:28px 48px;padding:20px">
+    <h2>Interactive statistics</h2>
+    <canvas id="pieChart" style="max-width:720px"></canvas>
+    <canvas id="barChart" style="max-width:720px;margin-top:22px"></canvas>
+    <p style="font-size:12px;opacity:0.8;margin-top:8px">Data sources: WHO, UNODC, peer-reviewed meta-analyses (links in Resources).</p>
+  </section>
+
+  <section id="prevention" class="subpages">
+    <h2>Prevention, Ethics & Responsible Behaviour</h2>
+    <ul>
+      <li>Promote evidence-based policies (tax, age limits, advertising restrictions).</li>
+      <li>Teach digital literacy, set device-free family times, and model healthy behaviour.</li>
+      <li>Provide non-judgmental access to treatment and harm reduction services.</li>
+      <li>Encourage employers, schools and platforms to adopt ethical design and supportive policies.</li>
+    </ul>
+    <p>Ethical awareness includes: informed consent to data collection, limits on persuasive design, and prioritising wellbeing over engagement metrics.</p>
+  </section>
+
+  <section id="resources" class="subpages card">
+    <h2>Resources & data</h2>
+    <ol>
+      <li>WHO — Global Information System on Alcohol and Health (alcohol consumption datasets)</li>
+      <li>WHO — Tobacco fact sheets & Global Tobacco Report (tobacco prevalence)</li>
+      <li>UNODC — World Drug Report (drug use & mortality)</li>
+      <li>Meng SQ et al. (2022) — meta-analysis: smartphone/social media addiction prevalence</li>
+      <li>Mohamed KO et al. (2024) — internet addiction pooled prevalence</li>
+    </ol>
+  </section>
+
+  <footer>
+    <div class="footer-left">
+      <div style="font-weight:700">Addiction Awareness — Healthier Futures</div>
+      <div style="font-size:13px;opacity:0.85">Campaign office: 123 Campaign Ave, Your City, Country | Email: campaign@awareness.org | Phone: +91-98765-43210</div>
+      <div style="font-size:12px;margin-top:8px">Follow us: <span class="socials"><a href="#">Twitter</a> <a href="#">Instagram</a> <a href="#">Facebook</a> <a href="#">LinkedIn</a></span></div>
+    </div>
+    <div style="text-align:right">
+      <div style="font-weight:700">Get involved</div>
+      <div style="font-size:13px;opacity:0.85">Volunteer • Donate • Partner</div>
+    </div>
+  </footer>
+
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+    // Pie: rough global burden distribution (illustrative: tobacco, alcohol, drugs, digital problems)
+    const pieCtx = document.getElementById('pieChart').getContext('2d');
+    const pie = new Chart(pieCtx, {
+      type:'doughnut',
+      data:{labels:['Tobacco (deaths)','Alcohol (deaths & DALYs)','Illicit drugs','Digital addiction (prevalence)'],
+        datasets:[{data:[7000,3300,600,300], // values: thousands/relative (visual)
+          backgroundColor:['#ff2d5533','#ff7a0033','#00a3ff33','#8a2be233']
+        }]
+      },
+      options:{plugins:{legend:{position:'right'}}}
+    });
+
+    // Bar: prevalence/scale
+    const barCtx = document.getElementById('barChart').getContext('2d');
+    const bar = new Chart(barCtx,{
+      type:'bar',
+      data:{labels:['Alcohol (L per adult)','Tobacco users (millions)','Drug-attrib deaths (thousands)','Smartphone addiction (%)','Internet addiction (%)'],
+            datasets:[{label:'Global stat',data:[5.5,1300,600,27,30],tension:0.3}]
+      },
+      options:{scales:{y:{beginAtZero:true}}}
+    });
+  </script>
+</body>
+</html>
